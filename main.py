@@ -14,7 +14,7 @@ def sellOrgans(organ = "heart", count = 1):
     newMoney = prices.organPrices[organ] * count + moneyXD.get()
     moneyXD.set(newMoney)
 
-    print(f"You monster. You have ${moneyXD.get()}!")
+    print(f"You have ${moneyXD.get()}!")
 
 root.title("Animal Organ Harvesting")
 root.minsize(384, 256)
